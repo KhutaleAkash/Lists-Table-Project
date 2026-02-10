@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lists</title>
+    <style>
+        body{
+            margin: 0px;
+            padding: 0px;
+            background-color: rgb(72, 72, 214);
+            box-sizing: border-box;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        h1{
+            text-align: center;
+            font-size: 50px;
+            color: white;
+        }
+        .main{
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            
+        }
+        .card{
+            background-color: white;
+            width: 200px;
+            height: 200px;
+            
+        }
+        .card p{
+            margin: 0;
+            padding: 20px;
+        }
+        .card ol,ul{
+            background-color: grey;
+        }
+        .card li{
+           padding: 5px;
+        }
+        .card ol,
+        .card ul {
+         padding: 15px 30px;
+        }
+
+        .main ol,ul{
+            text-align: center;
+        }
+        .left p{
+            background-color: rgb(106, 230, 106);
+            padding: 10px;
+        }
+        .middle p{
+            background-color: rgb(226, 96, 226);
+             padding: 10px;
+        }
+        .right p{
+            background-color: rgb(245, 184, 72);
+             padding: 10px;
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>HTML Lists</h1>
+   <div class="main">
+    <div class="left card">
+        <p>Fruits</p>
+        <ol>
+            <li>Apple</li>
+            <li>Mango</li>
+            <li>Orange</li>
+            
+        </ol>
+    </div>
+    <div class="middle card">
+        <p>vegetables</p>
+        <ul type="sqaure">
+            <li>Apple</li>
+            <li>Mango</li>
+            <li>Orange</li>
+            
+        </ul>
+    </div>
+    <div class="right card">
+        <p>Groceries</p>
+        <ul>
+            <li>Apple</li>
+            <li>Mango</li>
+            <li>Orange</li>
+            
+        </ul>
+    </div>
+   </div>
+
+    
+</body>
+</html>

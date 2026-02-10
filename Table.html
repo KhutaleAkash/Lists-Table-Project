@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+
+        }
+        .table1{
+            background-color: yellow;
+            text-align: center;
+            padding: 10px;
+           
+        }
+        table,th, td{
+            border: 2px solid black;
+            margin: auto;
+        }
+        thead, th{
+            background-color: red;
+        }
+        tbody,td{
+            background-color: green;
+        }
+        .Table2{
+            margin-top: 50px;
+        }
+        .Table2 th{
+            background-color: rgb(102, 102, 233);
+        }
+        .inner-table th {
+            background-color: #ffdd55;
+        }
+
+        td {
+            vertical-align: middle;
+        }
+        .table2{
+            margin-top: 20px;
+        }
+        .table2 th{
+            background-color: rgb(114, 114, 231);
+        }
+        .inner-table th{
+            background-color: rgb(223, 78, 78);
+        }
+        .table2 td{
+            background-color: white;
+        }
+        .table3{
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <div class="table1">
+        <h1>Make HTML Table</h1>
+        <table>
+        <thead>
+            <tr>
+                <th>First Name</th>
+                <th>Last Name</th>
+                <th>Position</th>
+                <th>Salary</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>James</td>
+                <td>Jeo</td>
+                <td>CEO</td>    
+                <td>$1300</td>        
+            </tr>
+
+            <tr>
+                <td>James</td>
+                <td>Jeo</td>
+                <td>CEO</td>    
+                <td>$1300</td>        
+            </tr>
+
+            <tr>
+                <td>James</td>
+                <td>Jeo</td>
+                <td>CEO</td>    
+                <td>$1300</td>        
+            </tr>
+
+            <tr>
+                <td>James</td>
+                <td>Jeo</td>
+                <td>CEO</td>    
+                <td>$1300</td>        
+            </tr>
+        </tbody>
+    </table>
+    </div>
+
+    <table class="table2">
+    <tr>
+        <th>Device</th>
+        <th>Brand</th>
+        <th>Specifications</th>
+    </tr>
+
+    <tr>
+        <td rowspan="2">Smartphone</td>
+        <td rowspan="2">Apple</td>
+        <td>
+            <!-- NESTED TABLE -->
+            <table class="inner-table">
+                <tr>
+                    <th>Model</th>
+                    <th>Storage</th>
+                </tr>
+                <tr>
+                    <td>iPhone 12 Pro</td>
+                    <td>256GB</td>
+                </tr>
+                <tr>
+                    <td>iPhone SE</td>
+                    <td>128GB</td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+
+    <tr></tr>
+
+    <tr>
+        <td>Laptop</td>
+        <td>HP</td>
+        <td>15.6" Display</td>
+    </tr>
+
+    <tr>
+        <td>Tablet</td>
+        <td>Samsung</td>
+        <td>10.5" Display</td>
+    </tr>
+
+</table>
+<table class="table3">
+    <tr>
+        <th rowspan="2"></th>
+        <th colspan="2">Average</th>
+        <th rowspan="2">Red Eyes</th>
+    </tr>
+
+
+    <tr>
+        <th>height</th>
+        <th>Weight</th>
+    </tr>
+    <tr>
+        <td>Male</td>
+        <td>1.9</td>
+        <td>0.003</td>
+        <td>40%</td>
+    </tr>
+    <tr>
+        <td>Female</td>
+        <td>1.7</td>
+        <td>0.002</td>
+        <td>30%</td>
+    </tr>
+
+</table>
+</body>
+</html>
